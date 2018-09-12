@@ -1,4 +1,5 @@
 1.关于select{}
+
 An empty select{} statement blocks indefinitely i.e. forever. It is similar to an empty for{} statement.
 
 `for{}` uses 100% CPU because it continuously executes the loop iteration.
